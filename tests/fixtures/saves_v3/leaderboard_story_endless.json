@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "record_id": "fixture-story-win",
+      "display_name": "Player",
+      "created_utc": "2026-11-16T00:34:57+00:00",
+      "mode": "story",
+      "result": "victory",
+      "score": 3024,
+      "seed": "2001",
+      "difficulty": "Easy",
+      "stage": 12,
+      "bosses": 3,
+      "gold": 120,
+      "classes": [
+        "Warrior"
+      ]
+    },
+    {
+      "record_id": "fixture-endless-loss",
+      "display_name": "Player",
+      "created_utc": "2026-11-16T00:34:57+00:00",
+      "mode": "endless",
+      "result": "defeat",
+      "score": 3024,
+      "seed": "2002",
+      "difficulty": "Hard",
+      "stage": 30,
+      "bosses": 0,
+      "gold": 120,
+      "classes": [
+        "Kitsune"
+      ]
+    }
+  ]
+}

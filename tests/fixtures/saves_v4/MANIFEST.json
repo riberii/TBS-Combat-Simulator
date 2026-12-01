@@ -1,0 +1,122 @@
+{
+  "generated_by": "tools/make_save_fixtures_v4.py",
+  "introduced_in": "roadmap S3 (resonance block, payload version 2)",
+  "note": "Written by the code that introduced the optional `resonance` block. Frozen: never regenerate with newer code (add saves_v5 for a later format). `expect` is what the loader must give back.",
+  "parent_commit": "ad6f97d",
+  "saves": {
+    "resonance_full_meter_ruin_trio": {
+      "expect": {
+        "classes": [
+          "WARRIOR",
+          "VAMPIRE",
+          "TANK"
+        ],
+        "gold": 410,
+        "has_resonance_block": true,
+        "in_encounter": false,
+        "payload_version": 2,
+        "resonance": {
+          "canticle": "RUIN",
+          "canticles_cast": 1,
+          "counterpoints": 4,
+          "echoes": [],
+          "enabled": true,
+          "meter": 100
+        },
+        "seed": 4004,
+        "stage": 6
+      },
+      "note": "full meter, Canticle of Ruin selected, one Canticle already cast, 3 heroes",
+      "sha256": "985c9792a3b68ec09e15d28d7fef7b10a1f44da003fb2f3db19f766f003fae96"
+    },
+    "resonance_meter_half_refuge": {
+      "expect": {
+        "classes": [
+          "WARRIOR",
+          "VAMPIRE"
+        ],
+        "gold": 120,
+        "has_resonance_block": true,
+        "in_encounter": false,
+        "payload_version": 2,
+        "resonance": {
+          "canticle": "REFUGE",
+          "canticles_cast": 0,
+          "counterpoints": 2,
+          "echoes": [],
+          "enabled": true,
+          "meter": 50
+        },
+        "seed": 4003,
+        "stage": 1
+      },
+      "note": "two real Counterpoints played, meter 50, Canticle of Refuge selected; saved between fights",
+      "sha256": "5a03a347e537b2bc290ee30d15ceae45464fd48d15f44ed4cd7761894dd3dea0"
+    },
+    "resonance_off_no_block": {
+      "expect": {
+        "classes": [
+          "WARRIOR",
+          "WITCH"
+        ],
+        "gold": 120,
+        "has_resonance_block": false,
+        "in_encounter": false,
+        "payload_version": 2,
+        "resonance": null,
+        "seed": 4001,
+        "stage": 3
+      },
+      "note": "default run: Resonance OFF and idle, so no `resonance` block is written",
+      "sha256": "f744e127fc6cb8c0229be4a7e04cd031998712981911d201c2fc348689394537"
+    },
+    "resonance_on_idle": {
+      "expect": {
+        "classes": [
+          "TANK",
+          "ROGUE"
+        ],
+        "gold": 120,
+        "has_resonance_block": true,
+        "in_encounter": false,
+        "payload_version": 2,
+        "resonance": {
+          "canticle": "",
+          "canticles_cast": 0,
+          "counterpoints": 0,
+          "echoes": [],
+          "enabled": true,
+          "meter": 0
+        },
+        "seed": 4002,
+        "stage": 2
+      },
+      "note": "Resonance enabled, nothing played yet: block with meter 0",
+      "sha256": "29035b3f192ebbc00f226b195c6b71afb7218781f18fb0324ffd5258f29e0643"
+    },
+    "resonance_saved_mid_fight_with_echoes": {
+      "expect": {
+        "classes": [
+          "WARRIOR",
+          "VAMPIRE"
+        ],
+        "gold": 120,
+        "has_resonance_block": true,
+        "in_encounter": true,
+        "payload_version": 2,
+        "resonance": {
+          "canticle": "",
+          "canticles_cast": 0,
+          "counterpoints": 0,
+          "echoes": [],
+          "enabled": true,
+          "meter": 0
+        },
+        "seed": 4005,
+        "stage": 1
+      },
+      "note": "saved mid-encounter with a live Echo; the file must hold no Echoes",
+      "sha256": "21a9d6f855ed1a992a6bfd42bee184da7d02fdb7df6ea8b65c5e42acaa94fa39"
+    }
+  }
+}

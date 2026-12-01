@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "shards": 120,
+  "unlocked_nodes": [
+    "warrior_t1",
+    "warrior_t2",
+    "witch_t1"
+  ],
+  "completed_daily": {
+    "20261114": true
+  },
+  "lifetime_victories": 3,
+  "lifetime_bosses": 7
+}

@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "record_id": "fixture-boss-rush",
+      "display_name": "Player",
+      "created_utc": "2026-11-16T00:34:57+00:00",
+      "mode": "boss_rush",
+      "result": "defeat",
+      "score": 1524,
+      "seed": "2003",
+      "difficulty": "Normal",
+      "stage": 8,
+      "bosses": 2,
+      "gold": 120,
+      "classes": [
+        "Tank"
+      ]
+    }
+  ]
+}

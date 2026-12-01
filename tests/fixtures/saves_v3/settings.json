@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "music_volume": 0.3,
+  "sfx_volume": 0.8,
+  "muted": true,
+  "fullscreen": false,
+  "screen_shake": false,
+  "particles": true,
+  "reduced_motion": false
+}

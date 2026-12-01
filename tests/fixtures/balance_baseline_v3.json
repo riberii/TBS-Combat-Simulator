@@ -1,0 +1,84 @@
+{
+ "skill": 0.75,
+ "rows": [
+  {
+   "party": "solo WARRIOR",
+   "clear_pct": 0.0,
+   "avg_stage": 5,
+   "median_stage": 4.0,
+   "runs": 6
+  },
+  {
+   "party": "solo TANK",
+   "clear_pct": 0.0,
+   "avg_stage": 7.5,
+   "median_stage": 7.5,
+   "runs": 6
+  },
+  {
+   "party": "solo ROGUE",
+   "clear_pct": 0.0,
+   "avg_stage": 4,
+   "median_stage": 4.0,
+   "runs": 6
+  },
+  {
+   "party": "solo WITCH",
+   "clear_pct": 0.0,
+   "avg_stage": 4,
+   "median_stage": 4.0,
+   "runs": 6
+  },
+  {
+   "party": "solo ANGEL",
+   "clear_pct": 0.0,
+   "avg_stage": 1,
+   "median_stage": 1.0,
+   "runs": 6
+  },
+  {
+   "party": "solo KITSUNE",
+   "clear_pct": 0.0,
+   "avg_stage": 4,
+   "median_stage": 4.0,
+   "runs": 6
+  },
+  {
+   "party": "solo VAMPIRE",
+   "clear_pct": 0.0,
+   "avg_stage": 6.5,
+   "median_stage": 7.5,
+   "runs": 6
+  },
+  {
+   "party": "solo DRAGONKIN",
+   "clear_pct": 0.0,
+   "avg_stage": 7.833333333333333,
+   "median_stage": 8.0,
+   "runs": 6
+  },
+  {
+   "party": "trio WARRIOR+WITCH+ANGEL",
+   "clear_pct": 0.0,
+   "avg_stage": 3.5,
+   "median_stage": 3.5,
+   "runs": 6
+  },
+  {
+   "party": "trio TANK+ROGUE+KITSUNE",
+   "clear_pct": 50.0,
+   "avg_stage": 11.833333333333334,
+   "median_stage": 12.0,
+   "runs": 6
+  },
+  {
+   "party": "trio VAMPIRE+DRAGONKIN+ANGEL",
+   "clear_pct": 0.0,
+   "avg_stage": 3.3333333333333335,
+   "median_stage": 3.5,
+   "runs": 6
+  }
+ ],
+ "errors": 0,
+ "stuck": 0
+}
